@@ -1,22 +1,22 @@
 # Hand-authored. Future versions will regenerate this from the
 # release-pipeline outputs to mirror agented's GoReleaser flow.
 cask "vibesurfer" do
-  version "0.3.2"
+  version "0.3.3"
 
   on_macos do
     on_arm do
-      sha256 "d5e10b040a0dfae97a8a12e7221dfd90ca2e6d92418a212fbc41f90957ad2071"
+      sha256 "85c03a23cef9a3bbc19f096b5a0a86429b46f03c640fe2db97190c1fddbae43d"
       url "https://github.com/frane/vibesurfer/releases/download/v#{version}/vs-v#{version}-aarch64-apple-darwin.tar.gz"
     end
     on_intel do
-      sha256 "1eda4e52d110b778f47f9ba0e60935d8e84fd296101a9a3d46785f5913c420cb"
+      sha256 "74a8d022fbdfda02d27115fdc9bc1fba6466d6c8c90affb76b8eb2670d15d73e"
       url "https://github.com/frane/vibesurfer/releases/download/v#{version}/vs-v#{version}-x86_64-apple-darwin.tar.gz"
     end
   end
 
   on_linux do
     on_intel do
-      sha256 "601dcac522261acf963bc35c640a775c18e892bc48e3fa1a75967683647e500f"
+      sha256 "7b3029b6811bf33db70386006f1497c749df7b2c305a680ae59a5b659da370df"
       url "https://github.com/frane/vibesurfer/releases/download/v#{version}/vs-v#{version}-x86_64-unknown-linux-gnu.tar.gz"
     end
   end
