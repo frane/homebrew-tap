@@ -8,25 +8,25 @@ cask "grpvn" do
     end
   end
 
-  version "0.15.4"
+  version "0.15.5"
 
   on_macos do
     on_arm do
-      sha256 "789a3227e8bb085f9d9aa62238a34f2ab53612aa3a78bafda5d26068af7a67e9"
+      sha256 "24f7a9434b08ee34c7e91b91cd5a17a0da198583f16ade4a672f51d1034262d1"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "f0a9489b5a522ac19b4dbae5670cda6cad20aec894f6d95fb49d38203e7c6aa9"
+      sha256 "1720550b6d234a2765ac04be181287f4aa5dc1fba34ff9e4407e43ae3e91f5d4"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "b7fcf35639934246d39f975dc3f63f34aeef42870d6bd09caadada36ca7725d1"
+      sha256 "38fc1253c0e81177791bf8f69a7f17ddfb5e5f70d362467c274ee50879bf1c87"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "94c05661b5a49e1057c44c63305709deffe833d8bd28c97fb88e5894b79aff60"
+      sha256 "76e386b4b8dd4d82cfc812ea8c078e88385e3f3b913e224c748acf3ce4f62838"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_linux_x86_64.tar.gz"
     end
   end
