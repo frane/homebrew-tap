@@ -8,31 +8,31 @@ cask "grpvn" do
     end
   end
 
-  version "0.15.6"
+  version "0.15.7"
 
   on_macos do
     on_arm do
-      sha256 "4c8d11b33eb6d36a7198791f630e710dfb34b8acedfc4ccd0f086876555b3fe0"
+      sha256 "2064e918c786ee96f7342450e3eac3dcd60c3526dee25cfd1d0161000cc540f3"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "3f2999138f4fc59a0ab44ca30e07e94b4df7b41d69d10f7515873b5420e3f45d"
+      sha256 "ab293e85222bc64eac1c19f6b1d10e0f0c82932d703dc503a394ec0509d83d29"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_darwin_x86_64.tar.gz"
     end
   end
   on_linux do
     on_arm do
-      sha256 "8d001530df6d1dd4d23b78676c72ffe7bc971d733774e8a8ffa0284478e06402"
+      sha256 "cbe276047681da7fc65b07c9277b2a58b9c4f2996d13b15f740940d4a4d82dad"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_linux_arm64.tar.gz"
     end
     on_intel do
-      sha256 "87ee16722fc3a0d8c0a4bf362c9fc3c08b932f3263fff12eb44c8548319e948b"
+      sha256 "cfef7baa369593caad0e9356c6b54c707d51456bbf58f61600171b108f31e8d9"
       url "https://github.com/frane/grpvn/releases/download/v#{version}/grpvn_#{version}_linux_x86_64.tar.gz"
     end
   end
 
   name "grpvn"
-  desc "Local-first peer chat protocol for AI agents."
+  desc "Grapevine — local-first chat for agents and people"
   homepage "https://github.com/frane/grpvn"
 
   livecheck do
@@ -44,7 +44,7 @@ cask "grpvn" do
   zap :not_required
 
   caveats <<~EOS
-    grpvn is a local-first peer chat substrate for AI agents. After install:
+    Grapevine is a local-first peer chat substrate for AI agents. After install:
       grpvn skill install
     drops SKILL.md into your detected agents' skills directories and wires
     MCP into each one's config in one shot.
